@@ -1,0 +1,8 @@
+functions and modules
+13/7/26
+--------syntax-------
+def functionname():
+
+    *code reusability
+    *easy maintenance
+    *code length
