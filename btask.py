@@ -549,3 +549,4 @@
 #     total_price = (price * quantity) - discount
 #     print(f'Total price is {total_price}')
 # product_price(1200, 2, 10)
+
