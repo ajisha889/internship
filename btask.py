@@ -550,3 +550,45 @@
 #     print(f'Total price is {total_price}')
 # product_price(1200, 2, 10)
 
+##Modules and Packages
+##problem1
+# import math
+# print(math.pi)
+
+##problem2
+# import math
+# num=int(input("Enter the number: "))
+# print(math.sqrt(num))
+
+##problem3
+# import math
+# print(math.pow(5,4))
+
+##problem4
+# import math
+# input=8.9
+# print("ceiling=",math.ceil(input))
+# print("floor=",math.floor(input))
+
+##problem5
+# import math
+# num=int(input("Enter the number: "))
+# print(math.factorial(num))
+
+##problem6
+# import random
+# print(random.randint(1,100))
+
+##problem7
+# import random
+# print(random.choice(['apple','Orange','Mango','Grapes']))
+
+##problem8
+# import datetime
+# print(datetime.datetime.now())
+
+##problem9
+# import datetime
+# print("Time=",datetime.datetime.now().time())
+
+#problem10

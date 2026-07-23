@@ -171,5 +171,23 @@
 
 ##Modules
 
+##OOPS in python
+
+class Car:
+    def __init__(self, brand, model, year):
+        self.brand = brand
+        self.model = model
+        self.year = year
+    def display_details(self):
+        print("Car Brand:", self.brand)
+        print("Car Model:", self.model)
+        print("Manufacturing Year:", self.year)
+car1 = Car("Toyota", "Corolla", 2022)
+car2 = Car("Hyundai", "Creta", 2024)
+print("Car 1 Details")
+car1.display_details()
+print("`Car 2 Details")
+car2.display_details()
+
 
 
